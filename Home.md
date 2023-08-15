@@ -14,7 +14,7 @@ Table of content
 0. [Contract](https://github.com/ISIS3510-202320-Team33/wiki/wiki/Contract) 
 
 1. Sprint 1
-1. > MS1
-1. > MS2
-1. > MS3
-1. > MS4
+* * * * MS1
+* * * * MS2
+* * * * MS3
+* * * * MS4
