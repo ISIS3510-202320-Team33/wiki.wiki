@@ -10,5 +10,5 @@ Team 33
 
 ***
 Table of content
-
+0. Contract 
 1. Sprint 1
