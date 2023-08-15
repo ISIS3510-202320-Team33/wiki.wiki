@@ -1,1 +1,9 @@
-Welcome to the documentation wiki!
+Team 33
+
+* Javier Cerino Pulido - j.cerino@uniandes.edu.co - [2jc26](https://github.com/2jc26)
+* Marco Zuliani Escalante - m.zuliani@uniandes.edu.co - [poloivaz](https://github.com/poloivaz)
+* Erich Giusseppe Soto Parada - eg.soto@uniandes.edu.co - [ErichGiusseppe](https://github.com/ErichGiusseppe)
+* Wilton Esteban Martínez Hernández - w.martinezh@uniandes.edu.co - [Wilton2612](https://github.com/Wilton2612)
+* Mateo López Céspedes - m.lopez23@uniandes.edu.co - [mateolopz](https://github.com/mateolopz)
+* Leandro Esteban Yara Ramírez - l.yara@uniandes.edu.co - [LeandroYara](https://github.com/LeandroYara)
+  
