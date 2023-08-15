@@ -18,21 +18,3 @@ _**1. Sprint 1**_
 > * MS2
 > * MS3
 > * MS4
-
-_**2. Sprint 2**_
-> * MS1
-> * MS2
-> * MS3
-> * MS4
-
-_**3. Sprint 3**_
-> * MS1
-> * MS2
-> * MS3
-> * MS4
-
-_**4. Sprint 4**_
-> * MS1
-> * MS2
-> * MS3
-> * MS4
