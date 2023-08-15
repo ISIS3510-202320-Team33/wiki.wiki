@@ -11,10 +11,28 @@ Team 33
 ***
 Table of content
 
-0. [Contract](https://github.com/ISIS3510-202320-Team33/wiki/wiki/Contract) 
+0. [Contract](https://github.com/ISIS3510-202320-Team33/wiki/wiki/Contract)
 
-1. Sprint 1
-* MS1
-* MS2
-* MS3
-* MS4
+_**1. Sprint 1**_
+> * MS1
+> * MS2
+> * MS3
+> * MS4
+
+_**2. Sprint 2**_
+> * MS1
+> * MS2
+> * MS3
+> * MS4
+
+_**3. Sprint 3**_
+> * MS1
+> * MS2
+> * MS3
+> * MS4
+
+_**4. Sprint 4**_
+> * MS1
+> * MS2
+> * MS3
+> * MS4
