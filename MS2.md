@@ -9,7 +9,7 @@
 
 * #### Marketplace Uniandes
 
-* #### Campus Interactive Map
+* #### Campus Interactive Map.
 
 ## 2. [Max 2 points] You have to deliver the interview structure used for each interview.
 This structure should include at least all the questions made in the interviews and
