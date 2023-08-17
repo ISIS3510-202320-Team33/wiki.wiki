@@ -25,9 +25,13 @@ Note: You could execute all the interviews in the same problem. However, we advi
 
 _"You should provide evidence that each member of the team did at least one interview, and we should be able to verify it."_
 
+[Interview Structure Student Brigade 1 - Marco Zuliani](https://github.com/ISIS3510-202320-Team33/wiki/files/12365318/Interview.Final.Structure.pdf)
+
 ## 3. [Max 2 points] You have to deliver an interview summary. 
 
 This summary should be single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions.).
+
+[Interview Student Brigade 1 - Marco Zuliani](https://uniandes-my.sharepoint.com/:u:/g/personal/m_zuliani_uniandes_edu_co/EQHt1oWvft9Loj9cbkALFJQBE_u6tiOL4Z6nL16aBIzoZA?e=NcaWHO)
 
 ## 4. [Max 2 points] You have to identify 4 complete situations for each interview. 
 You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
