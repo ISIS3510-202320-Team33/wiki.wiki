@@ -34,7 +34,13 @@ This summary should be single audio that contains the most relevant audio segmen
 
 [Interview Student Brigade 1 - Marco Zuliani](https://uniandes-my.sharepoint.com/:u:/g/personal/m_zuliani_uniandes_edu_co/EQHt1oWvft9Loj9cbkALFJQBE_u6tiOL4Z6nL16aBIzoZA?e=NcaWHO)
 
-[Interview Student Brigade 2 - Wilton Martínez](https://uniandes-my.sharepoint.com/:v:/g/personal/w_martinezh_uniandes_edu_co/EamQHN8ncTVIlw_xrHiMMtEBO16BQZo0vCG1IRlMc8wBmw?e=Lef8my&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+<details>
+  <summary>Wilton Martínez</summary>
+  
+  [Audio File - Interview Student Brigade 2 - Wilton Martínez](https://uniandes-my.sharepoint.com/:v:/g/personal/w_martinezh_uniandes_edu_co/EamQHN8ncTVIlw_xrHiMMtEBO16BQZo0vCG1IRlMc8wBmw?e=Lef8my&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+</details>
+
+
 
 ## 4. [Max 2 points] You have to identify 4 complete situations for each interview. 
 You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
