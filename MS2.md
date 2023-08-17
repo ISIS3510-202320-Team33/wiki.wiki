@@ -27,6 +27,10 @@ _"You should provide evidence that each member of the team did at least one inte
 
 [Interview Structure Student Brigade 1 - Marco Zuliani](https://github.com/ISIS3510-202320-Team33/wiki/files/12365318/Interview.Final.Structure.pdf)
 
+#### Wilton Martinez
+
+<iframe src="https://uniandes-my.sharepoint.com/personal/w_martinezh_uniandes_edu_co/_layouts/15/embed.aspx?UniqueId=df1c90a9-7127-4835-970f-f1ac788c32d1&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="interview_student_brigade ‐ Hecho con Clipchamp.mp4"></iframe>
+
 ## 3. [Max 2 points] You have to deliver an interview summary. 
 
 This summary should be single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions.).
