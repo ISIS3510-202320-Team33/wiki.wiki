@@ -34,6 +34,8 @@ This summary should be single audio that contains the most relevant audio segmen
 
 [Interview Student Brigade 1 - Marco Zuliani](https://uniandes-my.sharepoint.com/:u:/g/personal/m_zuliani_uniandes_edu_co/EQHt1oWvft9Loj9cbkALFJQBE_u6tiOL4Z6nL16aBIzoZA?e=NcaWHO)
 
+[Interview Marketplace Uniandes - Leandro Yara](https://uniandes-my.sharepoint.com/:u:/g/personal/l_yara_uniandes_edu_co/EYlz4sHRI0NDvayLWdSFZpMBUs_Qb-geNdowUBhKXDxObQ?e=Ug1NDK)
+
 <details>
   <summary>Wilton Martínez</summary>
 
