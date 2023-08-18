@@ -26,7 +26,6 @@ Note: You could execute all the interviews in the same problem. However, we advi
 _"You should provide evidence that each member of the team did at least one interview, and we should be able to verify it."_
 
 [Interview Structure Student Brigade 1 - Marco Zuliani](https://github.com/ISIS3510-202320-Team33/wiki/files/12365318/Interview.Final.Structure.pdf)
-[Interview Structure Uniandes Marketplace - Leandro Yara](https://uniandes-my.sharepoint.com/:w:/g/personal/l_yara_uniandes_edu_co/EXuErZCyBmRKr3QHGjFvyLwBiz66qn2wbRdp6UXa30aJ-Q?e=bPc6vW)
 
 
 ## 3. [Max 2 points] You have to deliver an interview summary. 
