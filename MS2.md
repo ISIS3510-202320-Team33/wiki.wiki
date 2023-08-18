@@ -36,7 +36,7 @@ This summary should be single audio that contains the most relevant audio segmen
 
 [Interview Student Brigade 1 - Marco Zuliani](https://uniandes-my.sharepoint.com/:u:/g/personal/m_zuliani_uniandes_edu_co/EQHt1oWvft9Loj9cbkALFJQBE_u6tiOL4Z6nL16aBIzoZA?e=NcaWHO)
 
-[Interview Marketplace Uniandes - Leandro Yara](https://uniandes-my.sharepoint.com/:u:/g/personal/l_yara_uniandes_edu_co/EYlz4sHRI0NDvayLWdSFZpMBUs_Qb-geNdowUBhKXDxObQ?e=Ug1NDK)
+[Interview Uniandes Marketplace - Leandro Yara](https://uniandes-my.sharepoint.com/:u:/g/personal/l_yara_uniandes_edu_co/EYlz4sHRI0NDvayLWdSFZpMBUs_Qb-geNdowUBhKXDxObQ?e=Ug1NDK)
 
 <details>
   <summary>Wilton Martínez</summary>
@@ -54,8 +54,11 @@ You should guide yourself in this process by the guidelines detailed on O1, whic
 Uniandes Marketplace - Leandro Yara:
 
 What -> The user is looking to sell various stuff around the university.
+
 How -> They seem worried, because their products don't have enough visibilization.
+
 Why -> Physical advertisement by one person is harder nowadays. Also, their products might be offered to the wrong clients.
+
 Who -> A young man. He's studying industrial engineering and has a small bag.
 
 ## 5. [Max 2 points] You should deliver at least 2 Journey maps following the observational methodologies described on O1. 
