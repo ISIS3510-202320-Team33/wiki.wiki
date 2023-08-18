@@ -51,6 +51,16 @@ This summary should be single audio that contains the most relevant audio segmen
 ## 4. [Max 2 points] You have to identify 4 complete situations for each interview. 
 You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
 
+Uniandes Marketplace - Leandro Yara:
+
+What -> The user is looking to sell various stuff around the university.
+
+How -> They seem worried, because their products don't have enough visibilization.
+
+Why -> Physical advertisement by one person is harder nowadays. Also, their products might be offered to the wrong clients.
+
+Who -> A young man. He's studying industrial engineering and has a small bag.
+
 ## 5. [Max 2 points] You should deliver at least 2 Journey maps following the observational methodologies described on O1. 
 
 _"You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."_
