@@ -23,3 +23,6 @@ Lastly, we aim to explore how the implementation of a catalog could enhance and 
 - ¿Cómo buscas salones ahora mismo?
 
 Thank you for your valuable insights, and I look forward to our discussion.
+
+## Consentimiento Informado Firmado donde se aprueba la grabación de la entrevista realizada
+[Consentimiento Informado] 
