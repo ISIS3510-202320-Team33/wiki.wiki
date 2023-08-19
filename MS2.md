@@ -44,6 +44,8 @@ Why -> Physical advertisement by one person is harder nowadays. Also, their prod
 
 Who -> A young man. He's studying industrial engineering and has a small bag.
 
+[Interview Insight Campus Interactive Map - Javier Cerino](https://github.com/ISIS3510-202320-Team33/wiki/wiki/Insights-Interview-Campus-Interactive-Map-‐-Javier-Cerino)
+
 ## 5. Journey Maps
 
 ### Student Brigade
