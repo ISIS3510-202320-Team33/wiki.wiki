@@ -44,16 +44,6 @@ Why -> Physical advertisement by one person is harder nowadays. Also, their prod
 
 Who -> A young man. He's studying industrial engineering and has a small bag.
 
-## Wilton Martinez
-| Situation | What? | How? | Why? | Who? |
-| --- | --- | --- | --- | --- |
-| 1 | A young woman is walking down the stairs and stumbles, ending up on the ground with serious injuries to her arm and head. | The young woman is very distraught, crying, and trembling. | The young woman urgently needs help, and the accident has triggered this reaction in her. | The young woman is a student at Universidad de los Andes. |
-| 2 | The young man is helping another person who has just had an accident. | He asks how they are doing and shouts for someone else to help. | He is unsure exactly who to ask for help. | Student of Civil Engineering at Universidad de los Andes. |
-| 3 | One person is attending to another person who has fainted. | Later, they run to the nearest entrance gate to get help. | They don't know the phone number for the Student Brigade. | Student of Environmental Engineering at Universidad de los Andes. |
-| 4 | An elderly person leaves the university late at night and suffers a serious arm injury. | They attempt to make a phone call, but it's not possible due to the arm injury. Additionally, they are agitated and shouting for help. | Shouting and attempting a phone call are the only possible ways to seek help in that moment. | Professor of Systems Engineering at Universidad de los Andes. |
-
-
-
 ## 5. Journey Maps
 
 ### Student Brigade
