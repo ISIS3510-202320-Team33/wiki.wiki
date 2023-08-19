@@ -22,9 +22,6 @@ interview and use the techniques learned in class and described on C1.
 > * c. At least 3 interviews in total for the group of 3
 
 Note: You could execute all the interviews in the same problem. However, we advise you not to do it, since the following steps will be very difficult if you decide to do so.
-<h1>
-HJola mundo
-</h1>
 
 _"You should provide evidence that each member of the team did at least one interview, and we should be able to verify it."_
 
