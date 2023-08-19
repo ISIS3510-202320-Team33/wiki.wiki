@@ -14,7 +14,7 @@
 
 [Interview Structure Uniandes Marketplace - Leandro Yara](https://uniandes-my.sharepoint.com/:w:/g/personal/l_yara_uniandes_edu_co/EXuErZCyBmRKr3QHGjFvyLwBiz66qn2wbRdp6UXa30aJ-Q?e=bPc6vW)
 
-[Interview Structure Campus Interactive Map - Javier Cerino](https://github.com/ISIS3510-202320-Team33/wiki/wiki/Interview-Structure-Campus-Interactive-Map)
+[Interview Structure Campus Interactive Map - Javier Cerino](https://github.com/ISIS3510-202320-Team33/wiki/wiki/Interview-Structure-Campus-Interactive-Map-‐-Javier-Cerino)
 
 ## 3.1 Interview Summary.
 
