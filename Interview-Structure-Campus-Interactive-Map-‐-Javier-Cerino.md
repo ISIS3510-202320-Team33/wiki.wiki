@@ -25,4 +25,8 @@ Lastly, we aim to explore how the implementation of a catalog could enhance and 
 Thank you for your valuable insights, and I look forward to our discussion.
 
 ## Consentimiento Informado Firmado donde se aprueba la grabación de la entrevista realizada
-[Consentimiento Informado] 
+<object data="https://github.com/ISIS3510-202320-Team33/wiki/files/12386556/Consentimiento_Informado_Entrevista_Javier_Cerino.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="https://github.com/ISIS3510-202320-Team33/wiki/files/12386556/Consentimiento_Informado_Entrevista_Javier_Cerino.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://github.com/ISIS3510-202320-Team33/wiki/files/12386556/Consentimiento_Informado_Entrevista_Javier_Cerino.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
