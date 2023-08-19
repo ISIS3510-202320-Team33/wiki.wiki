@@ -73,6 +73,12 @@ Who -> A young man. He's studying industrial engineering and has a small bag.
 
 _"You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."_
 
+<details>
+  <summary>Journey Map - Student Brigade</summary>
+  <br/>
+  <img src="https://github.com/ISIS3510-202320-Team33/wiki/assets/78174427/d979eac8-1520-4781-bfb5-44774bd95e13" />
+</details>
+
 ## 6. [Max 1 points] Describe the performed brainstorming process (C2) and the solution(s) that came from it. 
 
 Please, detail the procedure followed in order to derive the mentioned solutions.
