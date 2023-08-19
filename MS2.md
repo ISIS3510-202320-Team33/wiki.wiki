@@ -47,6 +47,8 @@ This summary should be single audio that contains the most relevant audio segmen
 
 [Interview Uniandes Marketplace - Leandro Yara](https://uniandes-my.sharepoint.com/:u:/g/personal/l_yara_uniandes_edu_co/EYlz4sHRI0NDvayLWdSFZpMBUs_Qb-geNdowUBhKXDxObQ?e=Ug1NDK)
 
+[Interview Campus Interactive Map - Javier Cerino](https://uniandes-my.sharepoint.com/:u:/g/personal/j_cerino_uniandes_edu_co/EZlIzHsZa4RHjSBsLs4_1zoBPI5gnM-GQFW5OVBJxnJWCw?e=qanZyC)
+
 <details>
   <summary>Wilton Martínez</summary>
 
